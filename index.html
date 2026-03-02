@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>IQRA MALIK | Designing Digital Experiences Beyond Gravity</title>
+    <meta name="description"
+        content="Portfolio of IQRA MALIK, a futuristic UI/UX designer and frontend developer specializing in zero-gravity digital experiences and glassmorphic designs.">
+    <meta name="keywords"
+        content="Iqra Malik, UI/UX Designer, Frontend Developer, Zero Gravity Design, Portfolio, Web Design, Futuristic UI">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="IQRA MALIK | Digital Experience Architect">
+    <meta property="og:description"
+        content="Explore a digital universe where design defies gravity. Modern UI/UX Portfolio.">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Canvas for Particle Background -->
+    <canvas id="bg-canvas"
+        style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: -1;"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo" style="font-family: var(--font-heading); font-size: 1.5rem; letter-spacing: 2px;">IQRA<span
+                style="color: var(--accent-primary);">.</span>M</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" style="display: none;">☰</div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <p class="tagline">Designing Digital Experiences Beyond Gravity</p>
+                <h1>IQRA MALIK</h1>
+                <p style="font-size: 1.1rem; color: var(--text-muted); max-width: 500px;">
+                    Designing weightless, immersive interfaces that bridge the gap between imagination and reality. I
+                    craft digital universes with soul.
+                </p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <!-- Decorative Floating Elements -->
+            <div class="floating"
+                style="position: absolute; right: 10%; top: 20%; width: 300px; height: 300px; border-radius: 50%; background: linear-gradient(var(--accent-primary), var(--accent-secondary)); filter: blur(100px); opacity: 0.2;">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="glass-card"
+                    style="padding: 50px; display: flex; gap: 50px; align-items: center; flex-wrap: wrap;">
+                    <div style="flex: 1; min-width: 300px;">
+                        <h2 style="font-size: 2.5rem; margin-bottom: 20px;">The Architect of <span
+                                style="color: var(--accent-primary);">Zero-G</span></h2>
+                        <p style="margin-bottom: 20px; color: var(--text-muted);">
+                            Hello, I'm Iqra. A digital creative who believes interfaces shouldn't just be seen—they
+                            should be felt. With a foundation in Computer Science and a passion for motion physics, I
+                            build web experiences that defy traditional constraints.
+                        </p>
+                        <p style="margin-bottom: 30px; color: var(--text-muted);">
+                            My approach combines surgical precision in code with a visionary eye for aesthetics,
+                            resulting in products that are both stunning and highly functional.
+                        </p>
+                        <a href="#" class="btn btn-secondary">Download CV</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section (Orbit) -->
+        <section id="skills" class="skills">
+            <h2 style="text-align: center; margin-bottom: 50px;">Core Superpowers</h2>
+            <div id="skills-orbit" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
+                <!-- Dynamically filled by script.js -->
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <h2 style="font-size: 3rem; margin-bottom: 40px;">Featured Chronicles</h2>
+            <div id="projects-grid" class="dynamic-grid">
+                <!-- Dynamically filled by script.js -->
+            </div>
+        </section>
+
+        <!-- Education/Timeline -->
+        <section id="education" class="education">
+            <h2 style="text-align: center; margin-bottom: 50px;">Evolution Path</h2>
+            <div id="education-timeline" class="container" style="max-width: 800px;">
+                <!-- Dynamically filled by script.js -->
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <h2 style="text-align: center; margin-bottom: 50px;">Digital Solutions</h2>
+            <div id="services-grid" class="dynamic-grid">
+                <!-- Dynamically filled by script.js -->
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container" style="max-width: 600px;">
+                <div class="glass-card" style="padding: 40px; text-align: center;">
+                    <h2 style="margin-bottom: 10px;">Initiate Transmission</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 30px;">Ready to build something that defies
+                        gravity? Let's talk.</p>
+                    <form id="contact-form" style="display: flex; flex-direction: column; gap: 15px;">
+                        <input type="text" placeholder="Your Name"
+                            style="padding: 15px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: white;"
+                            required>
+                        <input type="email" placeholder="Your Email"
+                            style="padding: 15px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: white;"
+                            required>
+                        <textarea placeholder="Your Message" rows="5"
+                            style="padding: 15px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: white;"
+                            required></textarea>
+                        <button type="submit" class="btn btn-primary" style="margin-top: 10px;">Launch Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: 50px 10%; border-top: 1px solid var(--glass-border); text-align: center;">
+        <div class="social-links" style="margin-bottom: 20px;">
+            <!-- Could be dynamically added -->
+        </div>
+        <p style="color: var(--text-muted);">&copy; 2026 Crafted in Zero Gravity by <span
+                style="color: var(--accent-primary);">IQRA MALIK</span></p>
+    </footer>
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org/",
+      "@type": "Person",
+      "name": "Iqra Malik",
+      "jobTitle": "UI/UX Designer & Frontend Developer",
+      "url": "https://iqramalik.com",
+      "description": "Professional portfolio of Iqra Malik, digital experience architect and developer."
+    }
+    </script>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
